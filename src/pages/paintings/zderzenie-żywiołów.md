@@ -1,7 +1,7 @@
 ---
 templateKey: painting-post.template
 date: 2026-12-30T21:07:00.000Z
-title: Zderzenie żywiołów
+title: Współistnienie / Coexistence
 image: /img/img_1181.jpg
 reserved: false
 sold: false
